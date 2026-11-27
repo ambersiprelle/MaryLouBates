@@ -12,14 +12,14 @@ Personal/bio site for Mary Lou Bates — author, rose enthusiast, Antarctic memo
 - **Deploy:** `fly deploy` (direct, no CI)
 - **Fly org:** personal
 - **Region:** iad
-- **Pages:** 5 (index, timeline, 2009-american-rose-annual, 2015-american-rose-annual, faq) + privacy (noindex)
+- **Pages:** 6 (index, book, timeline, 2009-american-rose-annual, 2015-american-rose-annual, faq) + privacy (noindex)
 - **Assets:** `wwwroot/` contains all HTML, css/, js/, images/, robots.txt, sitemap.xml
 
 ## SEO Status
 Full sweep done: robots.txt, sitemap.xml (5 URLs), OG + Twitter tags, canonicals, **Person** JSON-LD on homepage (not Organization — this is a bio site).
 10/23: www → apex 301 (Program.fs); Article JSON-LD on both rose-annual pages (author → `#person` on homepage); article titles lead with the article name; sitemap lastmod bumped (bump it whenever pages change).
 11/16: faq.html (8 Q&As + FAQPage JSON-LD, footer link "Questions" on every page, in sitemap + llms.txt); direct-answer opening line in the home About text; Person knowsAbout.
-NOT done (needs Amber's logins): Google Search Console + Bing Webmaster for maryloubates.com — site was not appearing in search as of 10/23. Next content: a /book page once Mary Lou has a title.
+NOT done (needs Amber's logins): Google Search Console + Bing Webmaster for maryloubates.com — site was not appearing in search as of 10/23. 11/27: book.html ("The Book", for agents: pitch line, her four seasons from the timeline, author credits, agent/editor inquiries, book news signup with source=book; Book JSON-LD, author → #person); linked in every nav + footer, home About, sitemap, llms.txt. Still needed from Mary Lou (listed in an HTML comment in book.html): working title, word count, status, comp titles, excerpt, headshot. Never fill these with guesses.
 
 ## Notes
 - Custom domain `maryloubates.com` is live (Fly certs issued for apex + www); Resend domain verified 10/23 (key + domain in Amber's Resend account); every email sent is listed at resend.com/emails
